@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>NexusTech | Plateforme Cyber & Innovation</title>
+    <meta name="description" content="Plateforme professionnelle sur la cybersécurité avec articles approfondis, inscription moderne et thèmes dynamiques (clair, sombre, océan).">
+    <link rel="stylesheet" href="stylle.css">
+</head>
+
+<body class="theme-light">
+    <header class="main-header">
+        <div class="container">
+            <div class="navbar">
+                <div class="logo"><a href="#">⚡ Article Blog Security</a></div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#">Accueil</a></li>
+                        <li><a href="#article-principal">Article</a></li>
+                        <li><a href="#inscription">contact</a></li>
+                        <li><a href="#Catégories">A propos</a></li>
+                        <li>
+                            <div class="theme-switcher" id="themeSwitcher">
+                                <button data-theme="light" class="theme-btn active" aria-label="Thème clair">☀️</button>
+                                <button data-theme="dark" class="theme-btn" aria-label="Thème sombre">🌙</button>
+                                <button data-theme="ocean" class="theme-btn" aria-label="Thème océan">🌊</button>
+                            </div>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <!-- BLOG GRID -->
+        <div class="grid-blog">
+            <article class="article-card fade-in" id="article-principal">
+                <div class="article-header">
+                    <h1>🚨 Ransomware 2025 : La guerre silencieuse de l'IA</h1>
+                    <div class="meta">
+                        <span>📅 24 Mars 2025</span>
+                        <span>✍️ Dr. DASSI , CISO & Chercheuse</span>
+                        <span>⏱️ 8 min de lecture</span>
+                    </div>
+                </div>
+                <div class="content-section">
+                    <p>L'intelligence artificielle générative est devenue une arme à double tranchant. En 2025, les ransomwares orchestrés par IA personnalisent chaque email de phishing avec une précision redoutable. Les défenseurs doivent désormais intégrer
+                        des contre-mesures actives basées sur l'IA comportementale.</p>
+                    <h2>🧬 1. RaaS 3.0 : Le crime en libre-service</h2>
+                    <p>Des plateformes clandestines proposent des ransomwares "no-code" où même un néophyte peut lancer des attaques ciblées. Le coût d'entrée est tombé à 40$ par campagne. Les secteurs critiques comme la santé, l'énergie et les fintechs
+                        sont les cibles prioritaires.</p>
+                    <div class="highlight">
+                        📊 Selon le rapport Threatscape 2025, les attaques par ransomware ont augmenté de 63% en un an, avec une rançon médiane de 2,2 millions USD.
+                    </div>
+                    <h2>🔐 2. Zero Trust + XDR : Le nouveau standard</h2>
+                    <p>L'adoption massive de l'architecture Zero Trust, combinée à des plateformes XDR (Extended Detection and Response), réduit le temps moyen de détection à moins de 4 heures. La sauvegarde immuable hors ligne reste la dernière ligne de
+                        défense efficace.</p>
+                    <h2>🧠 3. Cyber résilience : formation continue</h2>
+                    <p>Les programmes de simulation de phishing par IA immersive permettent de former les employés en conditions réelles. Une sensibilisation mensuelle réduit de 74% les risques d'infection initiale.</p>
+                    <p>👉 Anticipez, segmentez, auditez. La cybersécurité est un voyage, pas une destination.</p>
+                </div>
+            </article>
+
+            <aside class="sidebar">
+                <div class="sidebar-section" id="Catégories">
+                    <h3>📚 Catégories avancées</h3>
+                    <ul class="category-list">
+                        <li><a href="#">🔐 Threat Intelligence</a></li>
+                        <li><a href="#">☁️ Cloud Native Security</a></li>
+                        <li><a href="#">🧬 Offensive AI</a></li>
+                        <li><a href="#">📜 Conformité & RGPD</a></li>
+                        <li><a href="#">🛡️ SOC & SOAR</a></li>
+                    </ul>
+                </div>
+                <div class="sidebar-section">
+                    <h3>🔥 Tendance cette semaine</h3>
+                    <ul class="recent-list">
+                        <li><a href="#">Deepfake audio : détection temps réel</a><span> - 22 mars</span></li>
+                        <li><a href="#">Post-Quantum Cryptography : roadmap</a><span> - 18 mars</span></li>
+                        <li><a href="#">Bug Bounty 2025 : records de primes</a><span> - 14 mars</span></li>
+                        <li><a href="#">Rétro-ingénierie de malwares Rust</a><span> - 10 mars</span></li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
+
+        <!-- FORMULAIRE INSCRIPTION AVANCÉ STYLE PLATEFORME PRO -->
+        <section id="inscription" class="form-section fade-in">
+            <h2>🚀 Créer mon espace expert</h2>
+            <p class="form-sub" style="color: var(--text-muted); margin-bottom: 8px;">Rejoignez la communauté des 15 000 professionnels de la cyber & tech — inscription sécurisée.</p>
+            <form id="registerForm" action="#" method="post" enctype="multipart/form-data" novalidate>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="fullname" class="required">Nom complet</label>
+                        <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="Marie Laurent">
+                    </div>
+                    <div class="form-group">
+                        <label for="email_pro" class="required">Email professionnel</label>
+                        <input type="email" id="email_pro" name="email" required placeholder="marie.laurent@entreprise.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone" class="required">Téléphone</label>
+                        <input type="tel" id="phone" name="phone" required pattern="[0-9+\-\s]{8,20}" placeholder="+237 6 87 34 00 10">
+                    </div>
+                    <div class="form-group">
+                        <label for="birth" class="required">Date de naissance</label>
+                        <input type="date" id="birth" name="birthdate" required max="2007-12-31" min="1950-01-01">
+                    </div>
+                    <div class="form-group">
+                        <label for="matricule" class="required">Matricule / ID unique</label>
+                        <input type="text" id="matricule" name="matricule" required pattern="[A-Za-z0-9]{5,20}" placeholder="CYBER-25-001">
+                    </div>
+                    <div class="form-group">
+                        <label for="filiere" class="required">Domaine principal</label>
+                        <select id="filiere" name="filiere" required>
+                            <option value="">Sélectionner</option>
+                            <option value="cyber">Cybersécurité offensive</option>
+                            <option value="defense">Défense & IR</option>
+                            <option value="cloud">Cloud & DevOps Sec</option>
+                            <option value="ia">IA & Data Science</option>
+                            <option value="devsecops">DevSecOps</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <span class="required">Niveau d'expérience</span>
+                        <div class="radio-group">
+                            <label><input type="radio" name="exp" value="Junior" required> Junior</label>
+                            <label><input type="radio" name="exp" value="Confirmé"> Confirmé (3-7 ans)</label>
+                            <label><input type="radio" name="exp" value="Expert"> Expert >7 ans</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="pwd" class="required">Mot de passe</label>
+                        <input type="password" id="pwd" name="password" required minlength="8" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="8 caractères, maj, min, chiffre">
+                    </div>
+                    <div class="form-group">
+                        <label for="pwd_confirm" class="required">Confirmation</label>
+                        <input type="password" id="pwd_confirm" name="confirm_password" required>
+                        <div id="pwdMatchError" class="error-msg"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="avatar">Photo de Profil (optionnel)</label>
+                        <input type="file" id="avatar" accept="image/jpeg,image/png">
+                        <span class="file-note">Max 2 Mo, JPG/PNG</span>
+                        <div id="avatarError" class="error-msg"></div>
+                    </div>
+                    <div class="form-group full-width">
+                        <span class="required">Centres d'intérêt (au moins 1)</span>
+                        <div class="checkbox-group" id="interestsGroup">
+                            <label><input type="checkbox" name="interests" value="pentest"> Pentest & Red Team</label>
+                            <label><input type="checkbox" name="interests" value="forensic"> Forensic IR</label>
+                            <label><input type="checkbox" name="interests" value="cloudsec"> Cloud Security</label>
+                            <label><input type="checkbox" name="interests" value="ia_sec"> AI Security</label>
+                            <label><input type="checkbox" name="interests" value="blockchain"> Blockchain Sec</label>
+                        </div>
+                        <div id="interestError" class="error-msg"></div>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit" id="submitBtn">✨ S'inscrire maintenant</button>
+                <p style="font-size: 0.75rem; margin-top: 16px; color: var(--text-muted);">En cliquant, vous acceptez nos conditions générales et la politique de confidentialité.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="copyright">© 2025 NexusTech — Innovation & Cyber Résilience.</div>
+            <ul class="footer-links">
+                <li><a href="#">Confidentialité</a></li>
+                <li><a href="#">Mentions légales</a></li>
+                <li><a href="#">Accessibilité</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="scripte.js"></script>
+</body>
+
+</html>
